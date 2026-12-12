@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-10)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -16,12 +16,23 @@
 
 <!-- /.features -->
 
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`e3d79ed`](https://github.com/stdlib-js/stdlib/commit/e3d79ed5835cbeb72291ea87de791dbe9af42802) - correct TypeScript types in top-level `array` declarations [(#12365)](https://github.com/stdlib-js/stdlib/pull/12365)
+
+</section>
+
+<!-- /.bug-fixes -->
+
 <section class="commits">
 
 ### Commits
 
 <details>
 
+-   [`e3d79ed`](https://github.com/stdlib-js/stdlib/commit/e3d79ed5835cbeb72291ea87de791dbe9af42802) - **fix:** correct TypeScript types in top-level `array` declarations [(#12365)](https://github.com/stdlib-js/stdlib/pull/12365) _(by Philipp Burckhardt, Athan Reines)_
 -   [`cbba7f4`](https://github.com/stdlib-js/stdlib/commit/cbba7f44e7fab218c8c49cf6b71349c89f1c35b5) - **feat:** add float16 dtype support in `array/to-json` [(#12709)](https://github.com/stdlib-js/stdlib/pull/12709) _(by Gururaj Gurram)_
 -   [`d660241`](https://github.com/stdlib-js/stdlib/commit/d660241b4827a4c598b2334173552247ad4b839f) - **bench:** refactor to use string interpolation in `array` [(#11414)](https://github.com/stdlib-js/stdlib/pull/11414) _(by Karan Anand, Athan Reines)_
 -   [`d689d2d`](https://github.com/stdlib-js/stdlib/commit/d689d2dcba1570eedbbe3b7689dcbe1921ba11eb) - **chore:** propagate `node/` -> `n/` eslint plugin prefix update across README directives [(#11826)](https://github.com/stdlib-js/stdlib/pull/11826) _(by Philipp Burckhardt)_
